@@ -26,7 +26,7 @@ This project gives you a local Hadoop learning environment with:
 ## Prerequisites
 
 - Docker + Docker Compose plugin
-- Java 17+
+- Java 21+
 - Maven 3.9+
 
 ## Quick Start
