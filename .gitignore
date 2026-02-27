@@ -1,0 +1,17 @@
+.env
+.env.*
+examples/target/
+.m2/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
+*.log
+.DS_Store

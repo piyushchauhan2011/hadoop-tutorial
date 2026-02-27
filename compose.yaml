@@ -1,0 +1,29 @@
+services:
+  hadoop:
+    build:
+      context: .
+      dockerfile: docker/hadoop/Dockerfile
+      args:
+        HADOOP_VERSION: ${HADOOP_VERSION:-3.4.2}
+    container_name: ${PROJECT_NAME:-hadoop-tutorial}-hadoop
+    hostname: hadoop
+    environment:
+      HADOOP_VERSION: ${HADOOP_VERSION:-3.4.2}
+      HADOOP_HOME: /opt/hadoop
+      HADOOP_CONF_DIR: /opt/hadoop/etc/hadoop
+      JAVA_HOME: /opt/java/openjdk
+    ports:
+      - "9000:9000"
+      - "9864:9864"
+      - "9870:9870"
+      - "8088:8088"
+      - "19888:19888"
+    volumes:
+      - namenode-data:/var/lib/hadoop/hdfs/namenode
+      - datanode-data:/var/lib/hadoop/hdfs/datanode
+      - ./data/input:/workspace/input:ro
+    restart: unless-stopped
+
+volumes:
+  namenode-data:
+  datanode-data:

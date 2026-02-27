@@ -1,0 +1,3 @@
+Hadoop makes distributed storage and processing possible.
+Hadoop MapReduce processes large text datasets.
+Inverted index and word count are classic Hadoop exercises.
