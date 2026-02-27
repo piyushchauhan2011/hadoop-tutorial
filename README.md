@@ -57,10 +57,12 @@ scripts/run-inverted-index.sh
 
 ## UI Endpoints
 
-- NameNode UI: http://localhost:9870
-- DataNode UI: http://localhost:9864
-- YARN ResourceManager UI: http://localhost:8088
-- JobHistory UI: http://localhost:19888
+- NameNode UI: http://127.0.0.1:9870
+- DataNode UI: http://127.0.0.1:9864
+- YARN ResourceManager UI: http://127.0.0.1:8088
+- JobHistory UI: http://127.0.0.1:19888
+
+If `localhost` fails with connection reset on your OS/browser, use `127.0.0.1` to force IPv4 loopback.
 
 ## Scripts
 
